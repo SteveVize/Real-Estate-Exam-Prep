@@ -31,7 +31,7 @@ Two other notes:
 ## Running it
 It's a static site (`index.html` + `data.json` + `questions.json`) served by GitHub Pages. No build step and no server.
 
-- **Answer key**: the same four tests (Iowa, National 1, 2, 3) with no answering. Each page shows one question and only its correct answer, in book order, so you can memorize them. Arrow keys move between pages and your place is saved.
+- **Answer key**: the same four tests (Iowa, National 1, 2, 3) with no answering. Each page shows one question and only its correct answer, in book order, so you can memorize them. Arrow keys move between pages and your place is saved. When the answer is "All of the above", "Any of the above" or "None of the above", the page also lists the choices it covers (with ✓ or ✗), and for math questions it shows the work.
 
 ## Question wording
 
